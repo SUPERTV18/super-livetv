@@ -47,6 +47,18 @@
       "Origin": ""
     }
   },
+  "SUPERTV_1TOD": {
+    "url": "https://super-tvlive.ai.studio/live/ok/16655137185458.m3u8",
+    "allowedHosts": [
+      "restream-tv-beta.vercel.app",
+      "super-tvlive.ai.studio"
+    ],
+    "headers": {
+      "User-Agent": "",
+      "Referer": "",
+      "Origin": ""
+    }
+  },
   "SUPERTV_QURAAN": {
     "url": "https://super-tvlive.ai.studio/live/ok/15651334528597.m3u8",
     "allowedHosts": [
